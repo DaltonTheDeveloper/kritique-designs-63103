@@ -1,0 +1,19 @@
+{
+  "name": "Kritique Designs",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Kritique Designs. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13142293002",
+  "address": "1525 Chouteau Avenue, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#21d60d",
+    "accent": "#666320"
+  },
+  "recommended_domain": "kritiquedesigns.us",
+  "template": "bold"
+}
